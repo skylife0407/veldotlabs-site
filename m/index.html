@@ -98,6 +98,11 @@
           text(document.querySelector(".tag"), "참가 확정 초대");
           text(document.querySelector(".note"), "호스트가 보낸 초대 링크예요. 이 링크로 열면 승인을 기다리지 않고 바로 참가가 확정돼요.");
         }
+        // 운영자 체험용 샘플 미팅 (db/065): 실제 행사가 아님을 먼저 알림
+        if (m.is_demo) {
+          text(document.querySelector(".tag"), "운영자 체험용 샘플");
+          text(document.querySelector(".note"), "운영자 체험용 샘플입니다. 실제 행사는 열리지 않습니다. 로미에서 행사를 열면 참가자에게 이렇게 보여요. 앱이나 웹에서 열면 상세 화면까지 둘러볼 수 있어요(신청은 되지 않아요).");
+        }
         text(document.getElementById("title"), m.title);
         document.title = m.title + " · 로미";
         var d = new Date(m.meet_at);
