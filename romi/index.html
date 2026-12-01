@@ -62,7 +62,8 @@
     .step p { font-size: 14px; color: var(--muted); margin: 0; }
 
     .safety { background: var(--soft); }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .badge-work { display: inline-block; font-size: 13px; font-weight: 700; color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 6px; padding: 1px 8px; vertical-align: 1px; }
     .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
     .card h3 { font-size: 17px; margin: 0 0 6px; }
     .card p { font-size: 14px; color: var(--muted); margin: 0; }
@@ -166,7 +167,8 @@
       <h2>믿고 만날 수 있게</h2>
       <p class="sub">실제 만남이라 신뢰와 안전을 먼저 생각했어요</p>
       <div class="cards">
-        <div class="card"><span class="tag">본인인증</span><h3>19세 이상 · 1인 1계정</h3><p>미팅 신청과 호스트 활동 전에 휴대폰 본인인증을 해요. 한 사람은 한 계정만 쓸 수 있어요.</p></div>
+        <div class="card"><span class="tag">본인인증</span><h3>만나는 사람은 모두 본인인증 회원</h3><p>미팅을 신청하거나 열려면 휴대폰 본인인증을 꼭 거쳐야 해요. 19세 이상만, 한 사람은 한 계정만 쓸 수 있고 성별과 나이는 인증한 값으로 고정돼요.</p></div>
+        <div class="card"><span class="tag">직장 인증</span><h3><span class="badge-work">✓ 직장 인증</span> 배지</h3><p>회사 이메일로 인증한 회원은 프로필에 직장 인증 배지가 붙어요. 회사 이름은 공개되지 않고 배지만 보여요.</p></div>
         <div class="card"><span class="tag">매너</span><h3>노쇼·직전 취소 관리</h3><p>노쇼나 직전 취소가 쌓이면 신청이 제한돼요. 호스트는 신청자의 출석 신뢰 정보를 확인할 수 있어요.</p></div>
         <div class="card"><span class="tag">개인정보</span><h3>필요한 만큼만 공개</h3><p>목록에는 이름을 보이지 않고, 참가자 사진은 같은 미팅 참가자에게만 보여요. 참가자 화면은 캡처할 수 없어요.</p></div>
       </div>
@@ -214,7 +216,7 @@
             </div>
             <div class="ex-step">
               <img class="shot" src="ex/approve.jpg" alt="호스트 화면: 승인 대기 신청자의 프로필과 거절·수락 버튼" loading="lazy" width="560" height="1212">
-              <p class="cap"><strong>3. 호스트가 확인하고 승인해요</strong>신청자의 프로필을 보고 수락하거나 거절해요.</p>
+              <p class="cap"><strong>3. 호스트가 확인하고 승인해요</strong>신청자는 모두 본인인증을 마친 회원이에요. 프로필과 <span class="badge-work">✓ 직장 인증</span> 배지를 보고 수락하거나 거절해요.</p>
             </div>
             <div class="ex-step">
               <img class="shot" src="ex/notice.jpg" alt="알림 화면: 참가 확정, 호스트 공지, 진행 확정 알림" loading="lazy" width="560" height="1212">
@@ -243,7 +245,7 @@
             </div>
             <div class="ex-step">
               <img class="shot" src="ex/vote.jpg" alt="참가자 투표 화면: 대화 상대별 1순위·2순위 선택" loading="lazy" width="560" height="1212">
-              <p class="cap"><strong>3. 끝나면 비밀 투표를 해요</strong>마음에 든 사람을 1·2순위로 골라요. 결과 집계와 매칭 안내는 앱이 해요.</p>
+              <p class="cap"><strong>3. 끝나면 비밀 투표를 해요</strong>마음에 든 사람을 1·2순위로 골라요. 상대 프로필에는 <span class="badge-work">✓ 직장 인증</span> 배지도 함께 보여요. 결과 집계와 매칭 안내는 앱이 해요.</p>
             </div>
           </div>
           <p class="ex-note">실제 로미 화면이에요. 화면 속 미팅과 참가자는 예시용으로 만든 가상 인물이고, 사진은 AI로 만든 얼굴이에요.</p>
