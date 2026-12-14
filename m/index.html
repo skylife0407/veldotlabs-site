@@ -96,7 +96,8 @@
         if (m.is_private) text(document.querySelector(".tag"), "비공개 미팅 초대");
         if (inv) {
           text(document.querySelector(".tag"), "참가 확정 초대");
-          text(document.querySelector(".note"), "호스트가 보낸 초대 링크예요. 이 링크로 열면 승인을 기다리지 않고 바로 참가가 확정돼요.");
+          text(document.querySelector(".note"), "호스트가 보낸 초대 링크예요. 이 링크로 열면 승인을 기다리지 않고 바로 참가가 확정돼요." +
+            (isAndroid ? " 앱이 없으면 설치한 뒤 이 링크를 한 번 더 눌러 주세요." : ""));
         }
         // 운영자 체험용 샘플 미팅 (db/065): 실제 행사가 아님을 먼저 알림
         if (m.is_demo) {
