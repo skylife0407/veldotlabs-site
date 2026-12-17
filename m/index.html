@@ -87,7 +87,7 @@
       ? fetch(SUPABASE_URL + "/rest/v1/rpc/meeting_link_preview", {
           method: "POST", headers: headers, body: JSON.stringify({ p_meeting: id, p_key: key || inv }) })
       : fetch(SUPABASE_URL + "/rest/v1/meetings?id=eq." + id +
-          "&select=title,meet_at,place_name,location,male_capacity,female_capacity,male_count,female_count,price,status,age_group",
+          "&select=title,meet_at,place_name,location,male_capacity,female_capacity,male_count,female_count,price,price_male,price_female,status,age_group",
           { headers: headers }))
       .then(function (r) { return r.json(); })
       .then(function (rows) {
@@ -113,7 +113,9 @@
         var rows2 = [["일시", when], ["장소", m.place_name || m.location],
           ["인원", "남 " + m.male_count + "/" + m.male_capacity + " · 여 " + m.female_count + "/" + m.female_capacity]];
         if (m.age_group) rows2.push(["연령대", m.age_group]);
-        rows2.push(["참가비", m.price > 0 ? m.price.toLocaleString("ko-KR") + "원" : "무료"]);
+        var won = function (p) { return p > 0 ? p.toLocaleString("ko-KR") + "원" : "무료"; };
+        rows2.push(["참가비", m.price_male != null && m.price_female != null
+          ? "남 " + won(m.price_male) + " · 여 " + won(m.price_female) : won(m.price)]);
         var info = document.getElementById("info");
         rows2.forEach(function (r) {
           var div = document.createElement("div"); div.className = "row";
